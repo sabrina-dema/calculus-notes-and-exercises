@@ -1,15 +1,24 @@
-# Calculus 📐
+# Calculus 1 📐
 
-Repository containing step-by-step solved exercises, problem sets, and structured study notes for the **Calculus** course (Data Science & Computational Engineering).
-
-### 📚 Course Topics & Progress
-
-| # | Topic | Status |
-| :--- | :--- | :--- |
-| 01 | Functions, Limits & Continuity | 🚧 In Progress |
-| 02 | Derivatives & Differentiation Rules | ⏳ Upcoming |
-| 03 | Applications of Derivatives & Optimization | ⏳ Upcoming |
-| 04 | Integrals, Techniques of Integration & Series | ⏳ Upcoming |
+Repository containing structured lecture notes, definitions, and step-by-step solved seminar problem sets for **Calculus 1** (*Data Science & Computational Engineering*).
 
 ---
-*Notes and solved problem sets are updated weekly throughout the semester.*
+
+### 📚 Course Modules & Seminar Solutions
+
+| # | Module / Folder | Topics Covered | Status |
+| :--- | :--- | :--- | :---: |
+| 01 | [Functions & Representations](./01-functions) | Domain and range, difference quotient, Vertical Line Test, piecewise & absolute value functions, symmetry, monotonicity, and Seminar 1 solutions | ✅ Completed |
+| 02 | Limits & Continuity | Limit laws, one-sided limits, infinite limits, Squeeze Theorem, and types of discontinuities | ⏳ Upcoming |
+| 03 | Derivatives & Differentiation Rules | Definition of the derivative, power/product/quotient rules, chain rule, and implicit differentiation | ⏳ Upcoming |
+| 04 | Applications of Derivatives | Related rates, linear approximation, extreme values, Mean Value Theorem, curve sketching, and optimization | ⏳ Upcoming |
+| 05 | Integrals & Fundamental Theorem of Calculus | Antiderivatives, Riemann sums, definite integrals, and substitution rule | ⏳ Upcoming |
+
+---
+
+### 🛠️ Tools & Languages
+* **Documentation & Math:** Markdown & LaTeX
+* **Symbolic & Numerical Verification:** Python (SymPy / NumPy)
+
+---
+*Lecture summaries and worked seminar solutions are updated weekly throughout the semester.*
